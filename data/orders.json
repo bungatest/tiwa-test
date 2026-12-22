@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "customer": "Budi Santoso",
+    "price": 100000,
+    "qty": 2,
+    "shippingFee": 15000,
+    "total": 215000,
+    "internalSecret": "seed-secret-001",
+    "createdAt": "2026-12-20T03:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "customer": "Siti Rahma",
+    "price": 75000,
+    "qty": 1,
+    "shippingFee": 15000,
+    "total": 90000,
+    "internalSecret": "seed-secret-002",
+    "createdAt": "2026-12-21T05:30:00.000Z"
+  }
+]
